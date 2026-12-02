@@ -32,4 +32,4 @@ Open when implementing validation, autofill, text entry, pickers or range contro
 | Switch | Submitting a labeled binary preference | [Authored guide](switch.md) · [Published edition](switch-published.md) · [Behavior criteria](switch-criteria.md) |
 | Tree view | Expanding a parent while preserving focus and selection | [Authored guide](tree-view.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

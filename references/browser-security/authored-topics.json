@@ -18,7 +18,6 @@
     {"topic": "Restrict outbound connections", "file": "references/browser-security/restrict-outbound-connections/index.md", "summary": "Open when constraining network destinations for documents and workers.", "keywords": ["restrict-outbound-connections", "Authored guide", "connection-allowlists"]},
     {"topic": "Local network access", "file": "references/browser-security/local-network-access/index.md", "summary": "Open when requesting access to a known device on the local network.", "keywords": ["local-network-access", "Authored guide", "local-network-access"]},
     {"topic": "Digital signatures", "file": "references/browser-security/digital-signatures/index.md", "summary": "Open when verifying the authenticity of serialized bytes.", "keywords": ["digital-signatures", "Authored guide", "tmp-webcrypto-modern-algos", "web-cryptography"]},
-    {"topic": "Client side encryption", "file": "references/browser-security/client-side-encryption/index.md", "summary": "Open when establishing keys and authenticating encrypted data.", "keywords": ["client-side-encryption", "Authored guide", "tmp-webcrypto-modern-algos", "web-cryptography"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Client side encryption", "file": "references/browser-security/client-side-encryption/index.md", "summary": "Open when establishing keys and authenticating encrypted data.", "keywords": ["client-side-encryption", "Authored guide", "tmp-webcrypto-modern-algos", "web-cryptography"]}
   ]
 }

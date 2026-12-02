@@ -22,4 +22,4 @@ Open when implementing origin checks, content safety, cryptography or passkeys.
 | Digital signatures | Verifying the authenticity of serialized bytes | [Authored guide](digital-signatures/index.md) · [Published edition](digital-signatures-published/index.md) · [Behavior criteria](digital-signatures-criteria.md) |
 | Client side encryption | Establishing keys and authenticating encrypted data | [Authored guide](client-side-encryption/index.md) · [Published edition](client-side-encryption-published/index.md) · [Behavior criteria](client-side-encryption-criteria.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

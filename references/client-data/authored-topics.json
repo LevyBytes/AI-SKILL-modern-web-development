@@ -7,7 +7,6 @@
     {"topic": "Coordinate global events", "file": "references/client-data/coordinate-global-events.md", "summary": "Open when resolving repeated or skipped wall-clock times.", "keywords": ["coordinate-global-events", "Authored guide", "temporal"]},
     {"topic": "Calculate event differentials", "file": "references/client-data/calculate-event-differentials/overview.md", "summary": "Open when measuring elapsed or calendar time between two events.", "keywords": ["calculate-event-differentials", "Authored guide", "temporal", "intl-duration-format"]},
     {"topic": "Sort high precision timestamps", "file": "references/client-data/sort-high-precision-timestamps.md", "summary": "Open when ordering submillisecond records without loss of precision.", "keywords": ["sort-high-precision-timestamps", "Authored guide", "temporal"]},
-    {"topic": "Support global calendar systems", "file": "references/client-data/support-global-calendar-systems.md", "summary": "Open when retaining non-ISO calendar meaning across conversions.", "keywords": ["support-global-calendar-systems", "Authored guide", "temporal"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Support global calendar systems", "file": "references/client-data/support-global-calendar-systems.md", "summary": "Open when retaining non-ISO calendar meaning across conversions.", "keywords": ["support-global-calendar-systems", "Authored guide", "temporal"]}
   ]
 }

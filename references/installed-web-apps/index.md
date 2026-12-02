@@ -15,4 +15,4 @@ Open when building offline behavior, installation, updates or OS integration.
 | Os launch and file handling | Handling a document opened by the operating system | [Authored guide](os-launch-and-file-handling.md) |
 | Custom window title bar | Reserving native window-control and drag regions | [Authored guide](custom-window-title-bar.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

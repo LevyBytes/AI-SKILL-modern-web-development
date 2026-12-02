@@ -23,4 +23,4 @@
 - Open when checking platform feature identifiers, trial records or fallback behavior. [Feature support and fallbacks](feature-support/index.md).
 - Open when interpreting the captured upstream retrieval workflow, evaluation vocabulary or result management. [Upstream tools and evaluation](upstream-operations/index.md).
 
-[Searchable topics](topics.json) · [Reference Language Selection](languages.md)
+[Searchable topics](topics.json)

@@ -21,7 +21,6 @@
     {"topic": "User pseudos", "file": "references/feature-support/user-pseudos/index.md", "summary": "Open when synchronizing visual validation and accessible field state.", "keywords": ["user-pseudos", "Document"]},
     {"topic": "Origin trials", "file": "references/feature-support/origin-trials.md", "summary": "Open when looking up the relevant Chromium feature trial.", "keywords": ["origin-trials", "Document"]},
     {"topic": "Pending web features", "file": "references/feature-support/pending-web-features.md", "summary": "Open when resolving provisional IDs to browser compatibility records.", "keywords": ["pending-web-features", "Document"]},
-    {"topic": "Volatile features", "file": "references/feature-support/volatile-features.md", "summary": "Open when identifying recently changed or device-dependent APIs.", "keywords": ["volatile-features", "Document"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Volatile features", "file": "references/feature-support/volatile-features.md", "summary": "Open when identifying recently changed or device-dependent APIs.", "keywords": ["volatile-features", "Document"]}
   ]
 }

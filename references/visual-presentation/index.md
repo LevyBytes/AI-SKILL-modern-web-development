@@ -33,4 +33,4 @@ Open when selecting typography, color, artwork and visual treatments.
 | Interactive content in 3d scenes | Keeping projected controls usable in a rendered scene | [Authored guide](interactive-content-in-3d-scenes/index.md) · [Published edition](interactive-content-in-3d-scenes-published/index.md) · [Behavior criteria](interactive-content-in-3d-scenes-criteria.md) |
 | Soft edge content fade | Fading the reading edge without obscuring focus | [Published edition](soft-edge-content-fade-published.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

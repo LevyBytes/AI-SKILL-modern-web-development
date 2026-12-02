@@ -23,7 +23,6 @@
     {"topic": "Export html media from canvas", "file": "references/visual-presentation/export-html-media-from-canvas-published/index.md", "summary": "Open when exporting rendered HTML as image or video frames.", "keywords": ["export-html-media-from-canvas", "Published edition", "canvas-html"]},
     {"topic": "Expose canvas content to browser features", "file": "references/visual-presentation/expose-canvas-content-to-browser-features-published/index.md", "summary": "Open when keeping canvas content discoverable and selectable.", "keywords": ["expose-canvas-content-to-browser-features", "Published edition", "canvas-html"]},
     {"topic": "Interactive content in 3d scenes", "file": "references/visual-presentation/interactive-content-in-3d-scenes-published/index.md", "summary": "Open when keeping projected controls usable in a rendered scene.", "keywords": ["interactive-content-in-3d-scenes", "Published edition", "canvas-html"]},
-    {"topic": "Soft edge content fade", "file": "references/visual-presentation/soft-edge-content-fade-published.md", "summary": "Open when fading the reading edge without obscuring focus.", "keywords": ["soft-edge-content-fade", "Published edition"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Soft edge content fade", "file": "references/visual-presentation/soft-edge-content-fade-published.md", "summary": "Open when fading the reading edge without obscuring focus.", "keywords": ["soft-edge-content-fade", "Published edition"]}
   ]
 }

@@ -35,10 +35,6 @@ Open when looking up a named web feature or source edition. [Reference index](re
 
 Open when searching the local corpus by task or running a browser grader. [Local lookup and grading](references/local-tools.md).
 
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
-
 # Context For Open Source
 
 Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://github.com/GoogleChrome/modern-web-guidance-src) when dealing with defects or issues that may come up from interpreting this skill's references.

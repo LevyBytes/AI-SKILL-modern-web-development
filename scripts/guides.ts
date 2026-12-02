@@ -71,7 +71,6 @@ export function buildIndex(): Index {
       if (!fs.existsSync(catalog)) continue;
       const { topics } = JSON.parse(fs.readFileSync(catalog, 'utf8')) as { topics: Topic[] };
       for (const topic of topics) {
-        if (topic.file === 'references/languages.md') continue;
         const key = topic.keywords[0];
         if (!key) throw Error('Missing topic key in ' + catalog);
         const id = namespace[area] ? namespace[area] + '/' + key : key;

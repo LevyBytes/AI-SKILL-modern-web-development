@@ -21,7 +21,6 @@
     {"topic": "Rich media picker", "file": "references/form-controls/rich-media-picker-criteria.md", "summary": "Open when adding thumbnails while preserving option labels.", "keywords": ["rich-media-picker", "Behavior criteria", "customizable-select"]},
     {"topic": "Button group", "file": "references/form-controls/button-group-criteria.md", "summary": "Open when representing a mutually exclusive choice as segments.", "keywords": ["button-group", "Behavior criteria", "tmp-customizable-select-listbox"]},
     {"topic": "Slider", "file": "references/form-controls/slider-criteria.md", "summary": "Open when exposing a numeric value and increment to keyboard users.", "keywords": ["slider", "Behavior criteria", "accent-color", "input-range", "appearance"]},
-    {"topic": "Switch", "file": "references/form-controls/switch-criteria.md", "summary": "Open when submitting a labeled binary preference.", "keywords": ["switch", "Behavior criteria", "switch-control", "accent-color"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Switch", "file": "references/form-controls/switch-criteria.md", "summary": "Open when submitting a labeled binary preference.", "keywords": ["switch", "Behavior criteria", "switch-control", "accent-color"]}
   ]
 }

@@ -25,4 +25,4 @@ Open when choosing layout, intrinsic sizing, conditional styles or responsive co
 | Calculate with intrinsic sizes | Combining a content measurement with a length | [Authored guide](calculate-with-intrinsic-sizes/index.md) · [Published edition](calculate-with-intrinsic-sizes-published/index.md) · [Behavior criteria](calculate-with-intrinsic-sizes-criteria.md) |
 | Animate to intrinsic sizes | Transitioning between a fixed size and content height | [Authored guide](animate-to-intrinsic-sizes/overview.md) · [Published edition](animate-to-intrinsic-sizes-published/overview.md) · [Behavior criteria](animate-to-intrinsic-sizes-criteria.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

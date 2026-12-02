@@ -21,7 +21,6 @@
     {"topic": "Storage", "file": "references/extension-development/storage.md", "summary": "Open when choosing the lifetime and scope of extension state.", "keywords": ["storage", "Document"]},
     {"topic": "Tab management", "file": "references/extension-development/tab-management/overview.md", "summary": "Open when reading tab metadata or grouping windows with appropriate grants.", "keywords": ["tab-management", "Document"]},
     {"topic": "User scripts", "file": "references/extension-development/user-scripts/index.md", "summary": "Open when handling user-supplied scripts under explicit browser opt-in.", "keywords": ["user-scripts", "Document"]},
-    {"topic": "Extension workflows", "file": "references/extension-development/extension-workflows/index.md", "summary": "Open when choosing the component that owns a browser action.", "keywords": ["extension-workflows", "Document"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Extension workflows", "file": "references/extension-development/extension-workflows/index.md", "summary": "Open when choosing the component that owns a browser action.", "keywords": ["extension-workflows", "Document"]}
   ]
 }

@@ -50,4 +50,4 @@ Open when handling gestures, navigation, focus, motion or scroll behavior.
 | Client side routing | Retaining link, history and focus behavior across in-app navigation | [Authored guide](client-side-routing.md) |
 | Interactive content reveal | Exposing the same hidden detail to pointer and keyboard users | [Authored guide](interactive-content-reveal/overview.md) · [Published edition](interactive-content-reveal-published/overview.md) · [Behavior criteria](interactive-content-reveal-criteria.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

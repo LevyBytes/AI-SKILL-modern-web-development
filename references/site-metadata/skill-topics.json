@@ -28,7 +28,6 @@
     {"topic": "Preview gallery", "file": "references/site-metadata/preview-gallery.md", "summary": "Open when building, checking and applying previews with the bundled scripts.", "keywords": ["preview-gallery", "Skill guide", "share-previews", "mockups"]},
     {"topic": "Preview configuration", "file": "references/site-metadata/preview-config.md", "summary": "Open when writing the scripts' configuration, the proposed metadata, share cards and icons.", "keywords": ["preview-config", "Skill guide", "preview-config-json"]},
     {"topic": "Site files configuration", "file": "references/site-metadata/site-files-config.md", "summary": "Open when choosing which site files the scripts propose and setting their options.", "keywords": ["site-files-config", "Skill guide", "site-files", "build-site-files"]},
-    {"topic": "Metadata audit", "file": "references/site-metadata/metadata-audit.md", "summary": "Open when checking head tags and metadata files before deployment, and reading the audit's findings.", "keywords": ["metadata-audit", "Skill guide", "check-metadata", "audit"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Metadata audit", "file": "references/site-metadata/metadata-audit.md", "summary": "Open when checking head tags and metadata files before deployment, and reading the audit's findings.", "keywords": ["metadata-audit", "Skill guide", "check-metadata", "audit"]}
   ]
 }

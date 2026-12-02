@@ -9,4 +9,4 @@ Open when checking device support for prompting, translation, detection or summa
 | Summarizer | Condensing text using a downloaded device model | [Authored guide](summarizer/overview.md) · [Published edition](summarizer-published/overview.md) · [Behavior criteria](summarizer-criteria.md) |
 | Translator | Checking whether a particular language pair works locally | [Authored guide](translator/index.md) · [Published edition](translator-published/index.md) · [Behavior criteria](translator-criteria.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

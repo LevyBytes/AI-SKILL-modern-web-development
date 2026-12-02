@@ -23,7 +23,6 @@
     {"topic": "Chrome extension development", "file": "references/extension-development/topics.json", "summary": "Open when implementing Manifest V3 components, API calls or extension UI.", "keywords": ["Chrome extension development", "extension"]},
     {"topic": "Chrome Web Store preparation", "file": "references/extension-distribution/topics.json", "summary": "Open when preparing extension listing materials, privacy disclosures and review checks.", "keywords": ["Chrome Web Store preparation", "webstore"]},
     {"topic": "Feature support and fallbacks", "file": "references/feature-support/topics.json", "summary": "Open when checking platform feature identifiers, trial records or fallback behavior.", "keywords": ["Feature support and fallbacks", "feature"]},
-    {"topic": "Upstream tools and evaluation", "file": "references/upstream-operations/topics.json", "summary": "Open when interpreting the captured upstream retrieval workflow, evaluation vocabulary or result management.", "keywords": ["Upstream tools and evaluation", "upstream"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Upstream tools and evaluation", "file": "references/upstream-operations/topics.json", "summary": "Open when interpreting the captured upstream retrieval workflow, evaluation vocabulary or result management.", "keywords": ["Upstream tools and evaluation", "upstream"]}
   ]
 }

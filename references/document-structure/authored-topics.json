@@ -12,7 +12,6 @@
     {"topic": "Prerendering custom elements", "file": "references/document-structure/prerendering-custom-elements.md", "summary": "Open when reusing a declarative shadow root after script loads.", "keywords": ["prerendering-custom-elements", "Authored guide", "declarative-shadow-dom"]},
     {"topic": "Html markers", "file": "references/document-structure/html-markers.md", "summary": "Open when identifying server-rendered ranges during hydration.", "keywords": ["html-markers", "Authored guide", "html-processing-instructions"]},
     {"topic": "Camera and microphone capture", "file": "references/document-structure/camera-and-microphone-capture.md", "summary": "Open when requesting media devices and handling denial.", "keywords": ["camera-and-microphone-capture", "Authored guide", "usermedia", "tmp-camera-microphone", "media-capture"]},
-    {"topic": "User location", "file": "references/document-structure/user-location.md", "summary": "Open when obtaining a position or accepting a manual alternative.", "keywords": ["user-location", "Authored guide", "geolocation-element", "geolocation"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "User location", "file": "references/document-structure/user-location.md", "summary": "Open when obtaining a position or accepting a manual alternative.", "keywords": ["user-location", "Authored guide", "geolocation-element", "geolocation"]}
   ]
 }

@@ -10,4 +10,4 @@ Open when adapting navigation and interaction to devices and user preferences.
 | Natural interactions | Supporting keyboard, pointer and touch alternatives | [Authored guide](natural-interactions/overview.md) · [Published edition](natural-interactions-published/overview.md) · [Behavior criteria](natural-interactions-criteria.md) |
 | Preference aware ui | Responding to explicit language, motion or connection choices | [Authored guide](preference-aware-ui.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

@@ -33,4 +33,4 @@ Open when building navigation, dialogs, menus, tables or application controls.
 | Hovercard | Moving focus or a pointer into interactive preview content | [Authored guide](hovercard/index.md) · [Published edition](hovercard-published/index.md) · [Behavior criteria](hovercard-criteria.md) |
 | Dark mode toggle | Persisting a user override and returning to system preferences | [Authored guide](dark-mode-toggle/overview.md) · [Published edition](dark-mode-toggle-published/overview.md) · [Behavior criteria](dark-mode-toggle-criteria.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

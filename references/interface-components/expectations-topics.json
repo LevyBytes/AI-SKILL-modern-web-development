@@ -23,7 +23,6 @@
     {"topic": "Progress ring", "file": "references/interface-components/progress-ring-criteria.md", "summary": "Open when representing a fraction as a circular track.", "keywords": ["progress-ring", "Behavior criteria", "progress", "conic-gradients", "masks"]},
     {"topic": "Spinner", "file": "references/interface-components/spinner-criteria.md", "summary": "Open when signaling an operation whose duration is unknown.", "keywords": ["spinner", "Behavior criteria", "prefers-reduced-motion", "conic-gradients", "progress"]},
     {"topic": "Hovercard", "file": "references/interface-components/hovercard-criteria.md", "summary": "Open when moving focus or a pointer into interactive preview content.", "keywords": ["hovercard", "Behavior criteria", "popover", "popover-hint", "anchor-positioning"]},
-    {"topic": "Dark mode toggle", "file": "references/interface-components/dark-mode-toggle-criteria.md", "summary": "Open when persisting a user override and returning to system preferences.", "keywords": ["dark-mode-toggle", "Behavior criteria", "color-scheme", "prefers-color-scheme", "light-dark"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Dark mode toggle", "file": "references/interface-components/dark-mode-toggle-criteria.md", "summary": "Open when persisting a user override and returning to system preferences.", "keywords": ["dark-mode-toggle", "Behavior criteria", "color-scheme", "prefers-color-scheme", "light-dark"]}
   ]
 }

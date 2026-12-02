@@ -21,7 +21,6 @@
     {"topic": "Masonry layout", "file": "references/layout-and-cascade/masonry-layout.md", "summary": "Open when arranging unequal items while preserving reading order.", "keywords": ["masonry-layout", "Authored guide", "grid-lanes"]},
     {"topic": "Reduce style repetition", "file": "references/layout-and-cascade/reduce-style-repetition.md", "summary": "Open when encapsulating calculations in a CSS function.", "keywords": ["reduce-style-repetition", "Authored guide", "function"]},
     {"topic": "Calculate with intrinsic sizes", "file": "references/layout-and-cascade/calculate-with-intrinsic-sizes/index.md", "summary": "Open when combining a content measurement with a length.", "keywords": ["calculate-with-intrinsic-sizes", "Authored guide", "calc-size", "interpolate-size"]},
-    {"topic": "Animate to intrinsic sizes", "file": "references/layout-and-cascade/animate-to-intrinsic-sizes/overview.md", "summary": "Open when transitioning between a fixed size and content height.", "keywords": ["animate-to-intrinsic-sizes", "Authored guide", "calc-size", "interpolate-size"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Animate to intrinsic sizes", "file": "references/layout-and-cascade/animate-to-intrinsic-sizes/overview.md", "summary": "Open when transitioning between a fixed size and content height.", "keywords": ["animate-to-intrinsic-sizes", "Authored guide", "calc-size", "interpolate-size"]}
   ]
 }

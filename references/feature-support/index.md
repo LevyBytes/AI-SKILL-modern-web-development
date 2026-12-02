@@ -25,4 +25,4 @@ Open when checking platform feature identifiers, trial records or fallback behav
 | Pending web features | Resolving provisional IDs to browser compatibility records | [Document](pending-web-features.md) |
 | Volatile features | Identifying recently changed or device-dependent APIs | [Document](volatile-features.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

@@ -34,4 +34,4 @@ Open when measuring loading, rendering, interaction latency or resource prioriti
 | Batch analytics events | Combining pending measurements into a bounded request | [Authored guide](batch-analytics-events/overview.md) · [Published edition](batch-analytics-events-published/overview.md) · [Behavior criteria](batch-analytics-events-criteria.md) |
 | Full session analytics | Flushing a bounded summary when a document is hidden | [Authored guide](full-session-analytics/overview.md) · [Published edition](full-session-analytics-published/overview.md) · [Behavior criteria](full-session-analytics-criteria.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

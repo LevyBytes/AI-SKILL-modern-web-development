@@ -28,7 +28,6 @@
     {"topic": "Slider range", "file": "references/form-controls/slider-range.md", "summary": "Open when coordinating lower and upper value handles.", "keywords": ["slider-range", "Authored guide", "accent-color", "input-range", "grid"]},
     {"topic": "Slider tooltip", "file": "references/form-controls/slider-tooltip.md", "summary": "Open when positioning a live value above a range thumb.", "keywords": ["slider-tooltip", "Authored guide", "anchor-positioning"]},
     {"topic": "Switch", "file": "references/form-controls/switch.md", "summary": "Open when submitting a labeled binary preference.", "keywords": ["switch", "Authored guide", "switch-control", "accent-color"]},
-    {"topic": "Tree view", "file": "references/form-controls/tree-view.md", "summary": "Open when expanding a parent while preserving focus and selection.", "keywords": ["tree-view", "Authored guide", "details", "details-content", "tmp-customizable-select-listbox"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Tree view", "file": "references/form-controls/tree-view.md", "summary": "Open when expanding a parent while preserving focus and selection.", "keywords": ["tree-view", "Authored guide", "details", "details-content", "tmp-customizable-select-listbox"]}
   ]
 }

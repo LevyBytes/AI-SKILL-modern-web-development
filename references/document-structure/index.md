@@ -16,4 +16,4 @@ Open when choosing semantic elements, creating custom elements or managing a sha
 | Camera and microphone capture | Requesting media devices and handling denial | [Authored guide](camera-and-microphone-capture.md) |
 | User location | Obtaining a position or accepting a manual alternative | [Authored guide](user-location.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

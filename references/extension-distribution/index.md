@@ -9,4 +9,4 @@ Open when preparing extension listing materials, privacy disclosures and review 
 | Review checklist | Checking a packaged extension before store submission | [Document](review-checklist/overview.md) |
 | Store listing | Describing extension functionality for store review | [Document](store-listing/index.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

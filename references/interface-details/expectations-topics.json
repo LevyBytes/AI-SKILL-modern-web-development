@@ -14,7 +14,6 @@
     {"topic": "Carousel slide effects", "file": "references/interface-details/carousel-slide-effects-criteria.md", "summary": "Open when transforming each slide as a snap track scrolls.", "keywords": ["carousel-slide-effects", "Behavior criteria", "scroll-driven-animations", "scroll-snap"]},
     {"topic": "Single line overflow", "file": "references/interface-details/single-line-overflow-criteria.md", "summary": "Open when revealing a truncated label on demand.", "keywords": ["single-line-overflow", "Behavior criteria", "text-overflow", "container-queries", "scroll-driven-animations"]},
     {"topic": "Component specific light dark theme", "file": "references/interface-details/component-specific-light-dark-theme-criteria.md", "summary": "Open when selecting the scheme within a nested surface.", "keywords": ["component-specific-light-dark-theme", "Behavior criteria", "color-scheme", "light-dark"]},
-    {"topic": "Icons", "file": "references/interface-details/icons-criteria.md", "summary": "Open when choosing SVG or a mask for a scalable symbol.", "keywords": ["icons", "Behavior criteria", "svg", "masks", "image-set"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Icons", "file": "references/interface-details/icons-criteria.md", "summary": "Open when choosing SVG or a mask for a scalable symbol.", "keywords": ["icons", "Behavior criteria", "svg", "masks", "image-set"]}
   ]
 }

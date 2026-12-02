@@ -34,4 +34,4 @@ Open when writing a site's head tags, link card and search metadata, structured 
 
 Open when declaring an installable app's name, icons and display mode in its manifest. [Installed web applications](../installed-web-apps/index.md).
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

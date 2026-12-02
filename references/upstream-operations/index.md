@@ -10,4 +10,4 @@ Open when interpreting the captured upstream retrieval workflow, evaluation voca
 | Benchmark vocabulary | Distinguishing evaluation tasks, jobs and checks | [Document](lexicon/overview.md) |
 | Retrieval workflow | Consulting the upstream tool's search and retrieval conventions | [Authored guide](retrieval-workflow.md) · [Published edition](retrieval-workflow-published.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

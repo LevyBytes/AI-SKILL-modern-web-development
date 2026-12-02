@@ -20,7 +20,6 @@
     {"topic": "Custom select picker layouts", "file": "references/form-controls/custom-select-picker-layouts-published/index.md", "summary": "Open when arranging choices in a multi-column dropdown.", "keywords": ["custom-select-picker-layouts", "Published edition", "customizable-select"]},
     {"topic": "Rich media picker", "file": "references/form-controls/rich-media-picker-published/index.md", "summary": "Open when adding thumbnails while preserving option labels.", "keywords": ["rich-media-picker", "Published edition", "customizable-select"]},
     {"topic": "Slider", "file": "references/form-controls/slider-published/index.md", "summary": "Open when exposing a numeric value and increment to keyboard users.", "keywords": ["slider", "Published edition", "accent-color", "input-range", "appearance"]},
-    {"topic": "Switch", "file": "references/form-controls/switch-published.md", "summary": "Open when submitting a labeled binary preference.", "keywords": ["switch", "Published edition", "switch-control", "accent-color"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Switch", "file": "references/form-controls/switch-published.md", "summary": "Open when submitting a labeled binary preference.", "keywords": ["switch", "Published edition", "switch-control", "accent-color"]}
   ]
 }

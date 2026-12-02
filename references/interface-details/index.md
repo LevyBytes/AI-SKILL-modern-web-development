@@ -19,4 +19,4 @@ Open when positioning overlays or adding scroll cues, icons and overflow indicat
 | Component specific light dark theme | Selecting the scheme within a nested surface | [Authored guide](component-specific-light-dark-theme/overview.md) · [Published edition](component-specific-light-dark-theme-published/index.md) · [Behavior criteria](component-specific-light-dark-theme-criteria.md) |
 | Icons | Choosing SVG or a mask for a scalable symbol | [Authored guide](icons/index.md) · [Published edition](icons-published/index.md) · [Behavior criteria](icons-criteria.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

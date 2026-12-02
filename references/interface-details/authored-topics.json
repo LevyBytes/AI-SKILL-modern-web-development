@@ -15,7 +15,6 @@
     {"topic": "Single line overflow", "file": "references/interface-details/single-line-overflow/index.md", "summary": "Open when revealing a truncated label on demand.", "keywords": ["single-line-overflow", "Authored guide", "text-overflow", "container-queries", "scroll-driven-animations"]},
     {"topic": "Custom list markers", "file": "references/interface-details/custom-list-markers.md", "summary": "Open when styling counters while keeping list semantics.", "keywords": ["custom-list-markers", "Authored guide", "marker", "list-style", "subgrid"]},
     {"topic": "Component specific light dark theme", "file": "references/interface-details/component-specific-light-dark-theme/overview.md", "summary": "Open when selecting the scheme within a nested surface.", "keywords": ["component-specific-light-dark-theme", "Authored guide", "color-scheme", "light-dark"]},
-    {"topic": "Icons", "file": "references/interface-details/icons/index.md", "summary": "Open when choosing SVG or a mask for a scalable symbol.", "keywords": ["icons", "Authored guide", "svg", "masks", "image-set"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Icons", "file": "references/interface-details/icons/index.md", "summary": "Open when choosing SVG or a mask for a scalable symbol.", "keywords": ["icons", "Authored guide", "svg", "masks", "image-set"]}
   ]
 }

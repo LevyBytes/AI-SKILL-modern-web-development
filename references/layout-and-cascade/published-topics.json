@@ -19,7 +19,6 @@
     {"topic": "Overflow clipping control", "file": "references/layout-and-cascade/overflow-clipping-control-published/index.md", "summary": "Open when clipping paint without creating another scroller.", "keywords": ["overflow-clipping-control", "Published edition", "overflow-clip", "overflow-clip-margin"]},
     {"topic": "Reduce style repetition", "file": "references/layout-and-cascade/reduce-style-repetition-published.md", "summary": "Open when encapsulating calculations in a CSS function.", "keywords": ["reduce-style-repetition", "Published edition", "function"]},
     {"topic": "Calculate with intrinsic sizes", "file": "references/layout-and-cascade/calculate-with-intrinsic-sizes-published/index.md", "summary": "Open when combining a content measurement with a length.", "keywords": ["calculate-with-intrinsic-sizes", "Published edition", "calc-size", "interpolate-size"]},
-    {"topic": "Animate to intrinsic sizes", "file": "references/layout-and-cascade/animate-to-intrinsic-sizes-published/overview.md", "summary": "Open when transitioning between a fixed size and content height.", "keywords": ["animate-to-intrinsic-sizes", "Published edition", "calc-size", "interpolate-size"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Animate to intrinsic sizes", "file": "references/layout-and-cascade/animate-to-intrinsic-sizes-published/overview.md", "summary": "Open when transitioning between a fixed size and content height.", "keywords": ["animate-to-intrinsic-sizes", "Published edition", "calc-size", "interpolate-size"]}
   ]
 }

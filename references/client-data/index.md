@@ -11,4 +11,4 @@ Open when working with client data, timestamps, calendars or asynchronous state.
 | Sort high precision timestamps | Ordering submillisecond records without loss of precision | [Authored guide](sort-high-precision-timestamps.md) · [Published edition](sort-high-precision-timestamps-published.md) · [Behavior criteria](sort-high-precision-timestamps-criteria.md) |
 | Support global calendar systems | Retaining non-ISO calendar meaning across conversions | [Authored guide](support-global-calendar-systems.md) · [Published edition](support-global-calendar-systems-published/overview.md) · [Behavior criteria](support-global-calendar-systems-criteria.md) |
 
-[Searchable topics](topics.json) · [Reference Language Selection](../languages.md)
+[Searchable topics](topics.json)

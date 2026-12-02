@@ -28,7 +28,6 @@
     {"topic": "Apply webgl shaders", "file": "references/visual-presentation/apply-webgl-shaders/index.md", "summary": "Open when drawing DOM content into a GPU texture.", "keywords": ["apply-webgl-shaders", "Authored guide", "canvas-html"]},
     {"topic": "Export html media from canvas", "file": "references/visual-presentation/export-html-media-from-canvas/index.md", "summary": "Open when exporting rendered HTML as image or video frames.", "keywords": ["export-html-media-from-canvas", "Authored guide", "canvas-html"]},
     {"topic": "Expose canvas content to browser features", "file": "references/visual-presentation/expose-canvas-content-to-browser-features/index.md", "summary": "Open when keeping canvas content discoverable and selectable.", "keywords": ["expose-canvas-content-to-browser-features", "Authored guide", "canvas-html"]},
-    {"topic": "Interactive content in 3d scenes", "file": "references/visual-presentation/interactive-content-in-3d-scenes/index.md", "summary": "Open when keeping projected controls usable in a rendered scene.", "keywords": ["interactive-content-in-3d-scenes", "Authored guide", "canvas-html"]},
-    {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of references other than English.", "keywords": ["reference language", "translated references"]}
+    {"topic": "Interactive content in 3d scenes", "file": "references/visual-presentation/interactive-content-in-3d-scenes/index.md", "summary": "Open when keeping projected controls usable in a rendered scene.", "keywords": ["interactive-content-in-3d-scenes", "Authored guide", "canvas-html"]}
   ]
 }
